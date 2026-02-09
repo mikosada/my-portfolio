@@ -6,7 +6,7 @@ const projects = [
     title: "Secure Life Indonesia",
     description:
       "Built the website with WordPress, handled hosting configuration, and improved performance and SEO for better visibility.",
-    image: "/public/portfolio/portfolio1.png",
+    image: "/portfolio/portfolio1.png",
     tags: ["Wordpress", "PHP", "SEO", "Hosting", "Elementor"],
     demoUrl: "https://securelifeidn.com/",
     githubUrl: "",
@@ -16,7 +16,7 @@ const projects = [
     title: "Tiket.com (Final Bootcamp Project)",
     description:
       "Developed a tiket.com–inspired web application using Next.js, Express.js, MySQL, and Prisma ORM, focusing on full-stack integration and core booking features.",
-    image: "/public/portfolio/portfolio2.png",
+    image: "/portfolio/portfolio2.png",
     tags: ["Next.js", "Node.js", "Express.js", "MySQL", "PrismaDB"],
     demoUrl: "",
     githubUrl: "https://github.com/mikosada/mini-project-1",
@@ -26,7 +26,7 @@ const projects = [
     title: "Netflix Clone (Personal Project)",
     description:
       "A Netflix-inspired web application built using modern web technologies, replicating core streaming features and UI through data extraction and integration from public sources.",
-    image: "/public/portfolio/portfolio4.png",
+    image: "/portfolio/portfolio4.png",
     tags: ["React", "Node.js", "Express.js", "MongoDB"],
     demoUrl: "",
     githubUrl: "https://github.com/mikosada/movie-project",
@@ -36,7 +36,7 @@ const projects = [
     title: "Fruit Day Indonesia",
     description:
       "One of my earliest web projects, built using HTML, CSS, and JavaScript, focused on learning core web fundamentals and integrating data from public APIs.",
-    image: "/public/portfolio/portfolio3.png",
+    image: "/portfolio/portfolio3.png",
     tags: ["HTML", "CSS", "JavaScript", "Public APIs"],
     demoUrl: "",
     githubUrl: "https://github.com/mikosada/movie-project",
@@ -46,7 +46,7 @@ const projects = [
     title: "Google Flight (Clone)",
     description:
       "A flight search web application inspired by Google Flights, built with React (Vite), focusing on search, filtering, and responsive UI.",
-    image: "/public/portfolio/portfolio5.png",
+    image: "/portfolio/portfolio5.png",
     tags: ["React", "Node.js", "TypeScript", "Flight API"],
     demoUrl: "",
     githubUrl: "https://github.com/mikosada/movie-project",
